@@ -18,7 +18,7 @@ I'm the founder of ArchQA, QA Automation Lead at Wiser Technology, and Technical
 <a href="https://www.youtube.com/@archqa"><img alt="YouTube" src="./assets/buttons/youtube.png" height="34"></a>&nbsp;
 <a href="https://www.youtube.com/playlist?list=PLYxABk1YARBwA0TgHQrsmSRsWl6uh-FK8"><img alt="Podcast" src="./assets/buttons/podcast.png" height="34"></a>&nbsp;
 <a href="https://www.linkedin.com/in/ivdavidov/"><img alt="LinkedIn" src="./assets/buttons/linkedin.png" height="34"></a>&nbsp;
-<a href="https://buymeacoffee.com/idavidov"><img alt="Buy me a coffee" src="./assets/buttons/coffee.png" height="34"></a>
+<a href="https://buy.polar.sh/polar_cl_cNaGBDvR1I8zW4qzAlu98tU0mRtLu7LcGBJEO0ZQhF4"><img alt="Products" src="./assets/buttons/products.png" height="34"></a>
 </p>
 
 **Track record:** 5,000+ engineers trained · As seen at Packt, Applitools, SoftUni and ISTA 2026 · ISTQB CTFL · PSM I
@@ -30,7 +30,7 @@ I'm the founder of ArchQA, QA Automation Lead at Wiser Technology, and Technical
 
 I take you through the Agentic Playwright repo layer by layer: the `AGENTS.md` Constitution, the skills that load per file, and the hook that blocks XPath and hard waits before a file is written. Then we put it to work live. Co-taught with Debbie O'Brien. The ticket includes the recording and a certificate.
 
-<a href="https://www.eventbrite.co.uk/e/orchestrating-agentic-test-automation-with-playwright-cohort-4-tickets-2004423143580?aff=IVANC4"><img alt="Reserve your seat" src="./assets/buttons/reserve-seat.png" height="34"></a>
+<a href="https://www.eventbrite.co.uk/e/orchestrating-agentic-test-automation-with-playwright-cohort-4-tickets-2004423143580?aff=IVANC4&amp;discount=ivan40"><img alt="Reserve your seat" src="./assets/buttons/reserve-seat.png" height="34"></a>
 
 Earlier cohorts, with all the code: [C1](https://github.com/idavidov13/Orchestrating-AI-Native-Testing-with-Playwright) · [C2](https://github.com/idavidov13/Orchestrating-AI-Native-Testing-with-Playwright-C2) · [C3](https://github.com/idavidov13/Orchestrating-Agentic-Test-Automation-with-Playwright-C3)
 
